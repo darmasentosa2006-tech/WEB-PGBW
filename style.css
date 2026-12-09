@@ -182,9 +182,9 @@ section {
     }
 
     .hero {
-        flex-direction: column;
-        padding: 30px 5%;
-        gap: 25px;
+        flex-direction: row;
+        padding: 30px 3%;
+        gap: 10px;
     }
 
     .hero-main {
