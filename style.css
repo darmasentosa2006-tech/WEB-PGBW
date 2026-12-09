@@ -1,0 +1,785 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8e9;
+    color: #222;
+}
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff8e9;
+    gap: 30px;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* NAVBAR */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #222;
+    font-size: 25px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #f47721; 
+}
+
+/* SEARCH BOX */
+.search-box {
+    background-color: #f47721;
+    padding: 10px 18px;
+    border-radius: 25px;
+}
+
+.search-box input {
+    width: 300px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 15px;
+}
+
+.search-box input::placeholder {
+    color: white;
+}
+
+/* SECTION DASAR */
+section {
+    width: 100%;
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    min-height: 100px;
+    background-color: #f47721;
+}
+
+/* HERO SECTION */
+.hero {
+    width: 100%;
+    min-height: 500px;
+    padding: 50px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: linear-gradient(
+        110deg,
+        #C62828,
+        #FF8F00
+    );
+}
+
+/* HERO MAIN */
+.hero-main {
+    flex: 1.5;
+    transition: transform 0.7s ease-in-out;
+}
+
+.hero-main img {
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+.hero-main img:hover {
+    transform: scale(1.05);
+}
+
+/* HERO PRODUCTS */
+.hero-products {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.hero-products img {
+    width: 180px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.hero-products img:hover {
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE HERO */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 30px 5%;
+    }
+
+    .hero-products {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-products img {
+        width: 28%;
+        height: 100px;
+    }
+}
+
+/* ABOUT SECTION */
+.about {
+    width: 100%;
+    min-height: 420px;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background-color: #fff8e9;
+}
+
+/* ABOUT TEXT */
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.about-text p {
+    max-width: 500px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* ABOUT LOGO */
+.about-logo {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.about-logo.from-bottom {
+    transform: translateY(50px);
+}
+
+.about-logo.from-top {
+    transform: translateY(-50px);
+}
+
+.about-logo.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.about-logo img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* RESPONSIVE ABOUT */
+@media (max-width: 768px) {
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 7%;
+    }
+
+    .about-text h2 {
+        font-size: 36px;
+    }
+
+    .about-text p {
+        font-size: 16px;
+    }
+
+    .about-logo img {
+        max-width: 230px;
+    }
+}
+
+/* MERCHANDISE SECTION */
+.merchandise {
+    width: 100%;
+    min-height: 450px;
+    padding: 70px 8%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background-color: #fff8e9;
+}
+
+/* MERCHANDISE TEXT */
+.merchandise-text {
+    flex: 1;
+    min-width: 220px;
+}
+
+.merchandise-text h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.merchandise-text h3 {
+    font-size: 24px;
+    color: #f47721;
+}
+
+/* MERCHANDISE PRODUCTS */
+.merchandise-products {
+    flex: 1.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.merchandise-products img {
+    width: 30%;
+    max-width: 190px;
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.merchandise-products img:hover {
+    transform: translateY(-10px);
+}
+
+/* MERCHANDISE CAPTION */
+.merchandise-caption {
+    width: 100%;
+    text-align: center;
+    font-size: 15px;
+    color: #555;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE MERCHANDISE */
+@media (max-width: 768px) {
+
+    .merchandise {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .merchandise-text h2 {
+        font-size: 32px;
+    }
+
+    .merchandise-text h3 {
+        font-size: 20px;
+    }
+
+    .merchandise-products {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .merchandise-products img {
+        height: 130px;
+    }
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    background-color: #f47721;
+    color: white;
+    padding: 25px 8%;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 14px;
+}
+
+/* MERCHANDISE PAGE */
+.merch-page {
+    width: 100%;
+    min-height: 550px;
+    padding: 45px 2%;
+    background-color: #fff8e9;
+}
+
+.merch-page h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-decoration: underline;
+}
+
+.merch-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.merch-gallery a {
+    width: 28%;
+    max-width: 300px;
+    height: 210px;
+    display: block;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.merch-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.merch-gallery a:hover img {
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE MERCHANDISE PAGE */
+@media (max-width: 768px) {
+    .merch-gallery a {
+        width: 80%;
+        max-width: 350px;
+    }
+
+    .merch-page h2 {
+        font-size: 18px;
+    }
+}
+
+/* PLUSHIE PAGE */
+.plushie-page {
+    width: 100%;
+    min-height: 550px;
+    padding: 45px 2%;
+    background-color: #fff8e9;
+}
+
+.plushie-page h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-decoration: underline;
+}
+
+.plushie-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 20px;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.plushie-main img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.plushie-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.plushie-options a {
+    display: block;
+    height: 125px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.plushie-options img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.plushie-options a:hover img {
+    transform: scale(1.08);
+}
+
+.plushie-caption {
+    grid-column: 2;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: -5px;
+}
+
+/* RESPONSIVE PLUSHIE */
+@media (max-width: 768px) {
+    .plushie-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .plushie-main img {
+        height: 250px;
+    }
+
+    .plushie-options a {
+        height: 110px;
+    }
+
+    .plushie-caption {
+        grid-column: 1;
+    }
+}
+
+/* PRODUCT DETAIL */
+.product-detail {
+    width: 100%;
+    min-height: 550px;
+    padding: 45px 5%;
+    background-color: #fff8e9;
+}
+
+.product-detail h2 {
+    font-size: 22px;
+    margin-bottom: 40px;
+    text-decoration: underline;
+}
+
+.product-container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 50px;
+}
+
+.product-image {
+    flex: 1;
+}
+
+.product-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 350px;
+    object-fit: contain;
+}
+
+.product-info {
+    flex: 1;
+}
+
+.product-info h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.product-price {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.buy-button {
+    padding: 13px 55px;
+    border: none;
+    border-radius: 25px;
+    background-color: #f47721;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buy-button:hover {
+    background-color: #e84b2c;
+}
+
+/* RESPONSIVE PRODUCT */
+@media (max-width: 768px) {
+    .product-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product-info h1 {
+        font-size: 25px;
+    }
+}
+
+/* T-SHIRT SIZE OPTIONS */
+.size-options {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.size-options button {
+    width: 48px;
+    height: 42px;
+    border: 2px solid #f47721;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #222;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.size-options button:hover {
+    background-color: #f47721;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .size-options {
+        justify-content: center;
+    }
+}
+
+/* GAMES BANNER */
+.games-banner {
+    width: 100%;
+    height: 270px;
+    background: linear-gradient(
+        110deg,
+        #c9232d,
+        #ed4b16
+    );
+    border-radius: 8px;
+}
+
+/* GAMES PAGE */
+.games-page {
+    width: 100%;
+    min-height: 590px;
+    padding: 40px 3%;
+    background-color: #fff8e9;
+}
+
+.games-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    align-items: start;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.game-card {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #111;
+}
+
+.game-card img,
+.coming-soon-box {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.coming-soon-box {
+    background-color: #ffc32f;
+}
+
+.game-card p {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.game-card h3 {
+    font-size: 14px;
+    font-weight: 800;
+    margin-top: 3px;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+}
+
+/* RESPONSIVE GAMES */
+@media (max-width: 768px) {
+    .games-banner {
+        height: 180px;
+    }
+
+    .games-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 15px;
+    }
+}
+
+/* CATCH THE COIN PAGE */
+.catch-page {
+    width: 100%;
+    min-height: 600px;
+    padding: 40px 5%;
+    background-color: #fff8e9;
+}
+
+/* GAME INFORMATION */
+.catch-info {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+
+.catch-image {
+    flex: 1;
+}
+
+.catch-image img {
+    width: 100%;
+    max-width: 350px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.catch-description {
+    flex: 1;
+}
+
+.catch-description h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.catch-description p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* GAME AREA */
+.game-area {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.game-area h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.game-container {
+    width: 100%;
+    min-height: 450px;
+    padding: 20px;
+    background-color: #e9e9ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-placeholder {
+    text-align: center;
+    color: #555;
+}
+
+.game-placeholder p {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.game-placeholder span {
+    font-size: 15px;
+}
+
+/* TEMPAT GAME NANTINYA */
+.game-container iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+/* RESPONSIVE CATCH THE COIN */
+@media (max-width: 768px) {
+
+    .catch-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .catch-image img {
+        height: 200px;
+    }
+
+    .catch-description h1 {
+        font-size: 28px;
+    }
+
+    .game-container {
+        min-height: 300px;
+    }
+
+    .game-container iframe {
+        height: 300px;
+    }
+}
