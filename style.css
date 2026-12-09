@@ -142,29 +142,55 @@ section {
 @media (max-width: 768px) {
 
     .navbar {
-        flex-wrap: wrap;
-        gap: 15px;
+        flex-wrap: nowrap;
+        gap: 10px;
+        padding: 10px 3%;
+    }
+
+    .logo img {
+        width: 55px;
     }
 
     .nav-menu {
-        gap: 15px;
-        flex-wrap: wrap;
+        gap: 10px;
+        flex-wrap: nowrap;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+
+    .search-box {
+        padding: 7px 10px;
+    }
+
+    .search-box input {
+        width: 80px;
+        font-size: 11px;
     }
 
     .hero {
-        flex-direction: column;
-        padding: 30px 5%;
+        flex-direction: row;
+        padding: 30px 3%;
+        gap: 10px;
+    }
+
+    .hero-main {
+        flex: 1.5;
+        min-width: 0;
     }
 
     .hero-products {
         flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
+        flex-wrap: nowrap;
+        flex: 1;
+        gap: 5px;
+        min-width: 0;
     }
 
     .hero-products img {
-        width: 28%;
-        height: 100px;
+        width: 33%;
+        height: 150px;
     }
 }
 
