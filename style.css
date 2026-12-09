@@ -188,21 +188,30 @@ section {
     }
 
     .hero-main {
-        flex: 1.5;
+        flex: 1;
         min-width: 0;
+    }
+
+    .hero-main img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
     }
 
     .hero-products {
+        flex: 1;
+        min-width: 0;
+        display: flex;
         flex-direction: row;
         flex-wrap: nowrap;
-        flex: 1;
         gap: 5px;
-        min-width: 0;
     }
 
     .hero-products img {
-        width: 33%;
-        height: 150px;
+        width: calc((100% - 10px) / 3);
+        height: auto;
+        aspect-ratio: 3 / 5;
+        object-fit: cover;
     }
 }
 
