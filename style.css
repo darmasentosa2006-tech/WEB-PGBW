@@ -190,29 +190,19 @@ section {
     .hero-main {
         flex: 1.5;
         min-width: 0;
-        display: flex;
-        justify-content: center;
-    }
-
-    .hero-image {
-        width: 100%;
-        max-width: 450px;
     }
 
     .hero-products {
-        flex: 1;
-        min-width: 0;
-        display: flex;
         flex-direction: row;
         flex-wrap: nowrap;
-        justify-content: center;
+        flex: 1;
         gap: 5px;
+        min-width: 0;
     }
 
     .hero-products img {
         width: 33%;
         height: 150px;
-        object-fit: cover;
     }
 }
 
