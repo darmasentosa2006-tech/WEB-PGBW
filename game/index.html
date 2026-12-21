@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PlayerMovement</title>
+        <style>
+            body {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: #111;
+                color: rgb(249, 6, 6);
+                font-family: Arial, sans-serif;
+            }
+            canvas {
+                border: 3px solid rgb(5, 5, 5);
+                background: #0b0b0b;
+            }
+        </style>
+        <link rel="stylesheet" href="style.css">
+    </head>
+  <body>
+  <h1>Player Movement</h1>
+  <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+  <div class="hud">
+    <p>Score: <span id="score">0</span></p>
+            <p>Time: <span id="timer">60</span>s</p>
+            <p id="message">Coin didapatkan: 0</p>
+    <span class="coin" aria-hidden="true"></span>
+    <span>Coin</span>
+    <span>Skor: <strong id="score">0</strong></span>
+    <span id="status" role="status">Ayo mulai bermain!</span>
+    <button id="startBtn" type="button">Start Game</button>
+  </div>
+
+<audio id="coinSound" src="assets/coin.mp3" preload="auto"></audio>
+<audio id="hitSound" src="assets/hit.mp3" preload="auto"></audio>
+<audio id="winSound" src="assets/win.mp3" preload="auto"></audio>
+
+  <script src="game.js"></script>
+</body>
+</html>

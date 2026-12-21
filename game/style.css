@@ -1,0 +1,35 @@
+body { 
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+    background: #0e0d0d;
+    color: rgb(249, 6, 6);
+    font-family: Arial, sans-serif;
+}
+
+#startBtn {
+    padding: 8px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+canvas {
+    display: block;
+    margin: 0 auto;
+    background-color: #ffffff00;
+    border: 2px solid #333333;
+}
+
+.ui {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.ui p {
+    margin: 5px 0;
+}
