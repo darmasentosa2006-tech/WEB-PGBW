@@ -89,7 +89,7 @@ section {
     padding: 50px 5%;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 30px;
     background: linear-gradient(
         110deg,
@@ -389,14 +389,56 @@ section {
 /* FOOTER */
 .footer {
     width: 100%;
-    background-color: #f47721;
+    background-color: #FF8F00;
     color: white;
-    padding: 25px 8%;
+    padding: 15px 8%;
 }
 
-.footer-bottom {
+.footer-botom {
     text-align: center;
-    font-size: 14px;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+.footer-social p {
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0px;
+}
+
+.footer-social img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.footer-social img:hover {
+    transform: scale(1.2);
+}
+
+.footer-contact {
+    text-align: center;
+    margin: 5px;
+}
+
+.footer-contact h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-contact p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 5px;
 }
 
 /* MERCHANDISE PAGE */
